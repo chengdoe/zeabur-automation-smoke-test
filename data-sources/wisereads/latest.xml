@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/">
 <channel>
-<item><title>Wisereads Vol. 168 — Seneca's Letters to Lucilius, Joseph Cox on Manifestos, Fear, and 'Loser Thinking', and more</title><link>https://wise.readwise.io/issues/wisereads-vol-168/</link><description>
-Last week, we shared a full copy of The Commanding Heights by Will Manidis and Joe Roberts, a book-length essay exploring a possible future with AI. This week, we're sharing a copy of Seneca's Moral Letters to Lucilius, also known as Letters from a Stoic.
+<item><title>Wisereads Vol. 169 — Ralph Waldo Emerson's Essays, Addy Osmani on Critical thinking when agents do the work, and more</title><link>https://wise.readwise.io/issues/wisereads-vol-169/</link><description>
+Last week, we shared a copy of Seneca's Moral Letters to Lucilius, also known as Letters from a Stoic. This week, we're sharing a collection of Ralph Waldo Emerson's essays, including Self-Reliance, Compensation, and The Over-Soul.
 Keep reading to add to your Reader account below 👇
 
-</description><author>hello@readwise.io (Readwise)</author><pubDate>Sun, 08 Nov 2026 18:49:22 +0000</pubDate><guid>https://wise.readwise.io/issues/wisereads-vol-168/</guid><content:encoded><![CDATA[ 
+</description><author>hello@readwise.io (Readwise)</author><pubDate>Sun, 15 Nov 2026 15:04:53 +0000</pubDate><guid>https://wise.readwise.io/issues/wisereads-vol-169/</guid><content:encoded><![CDATA[ 
 
 
 <main>
-    <h1>Wisereads Vol. 168 — Seneca's Letters to Lucilius, Joseph Cox on Manifestos, Fear, and 'Loser Thinking', and more</h1>
+    <h1>Wisereads Vol. 169 — Ralph Waldo Emerson's Essays, Addy Osmani on Critical thinking when agents do the work, and more</h1>
     
     <p></p>
-<p>Last week, we shared a full copy of <em>The Commanding Heights</em> by Will Manidis and Joe Roberts, a book-length essay exploring a possible future with AI. <span style="background-color: #fbeeb8;">This week, we're sharing a copy of Seneca's <em>Moral Letters to Lucilius</em>, also known as <em>Letters from a Stoic</em>.</span></p>
+<p>Last week, we shared a copy of Seneca's <em>Moral Letters to Lucilius</em>, also known as <em>Letters from a Stoic</em>. <span style="background-color: #fbeeb8;">This week, we're sharing a collection of Ralph Waldo Emerson's essays, including Self-Reliance, Compensation, and The Over-Soul.</span></p>
 <p>Keep reading to add to your Reader account below 👇</p>
 <p></p>
 <p></p>
@@ -20,49 +20,49 @@ Keep reading to add to your Reader account below 👇
     <hr />
     <h2>Most highlighted Articles of the week</h2>
     
-        <a href="https://josephheath.substack.com/p/reproducing-civilization/">
-            <img class="document-image" src="https://readwise-assets.s3.amazonaws.com/media/wisereads/articles/reproducing-civilization/cover_image.jpg" alt="None" />
+        <a href="https://anthropic.com/research/components-of-agent-memory/">
+            <img class="document-image" src="https://readwise-assets.s3.amazonaws.com/media/wisereads/articles/the-components-of-agent-memory/cover_image.jpg" alt="None" />
         </a>
 
         <h3>
-            <a href="https://josephheath.substack.com/p/reproducing-civilization/">Reproducing civilization</a>
+            <a href="https://anthropic.com/research/components-of-agent-memory/">The components of agent memory</a>
         </h3>
         <p class="author">
-            Joseph Heath · In Due Course
+            Anthropic · anthropic.com
         </p>
-        <p>Philosophy professor Joseph Heath calls his teaching "civilizational maintenance," and in his telling the barbarians arrive on schedule. <span style="background-color: #fbeeb8;">"There's an old saying among sociologists, that civilization is subject to constant invasion by barbarians, in the form of children. In order for an institution to persist over time, the incoming cohort of young people must be persuaded to reproduce it."</span></p>
+        <p>Training an agent to capture memories that prove useful down the line is a thorny problem. Anthropic&rsquo;s researchers break down the tradeoffs and how the industry borrows from the human brain. <span style="background-color: #fbeeb8;">"Researchers at Letta and UC Berkeley proposed sleep-time compute as a way for models to use idle time between interactions to reorganize their existing context. The same idea can help agents organize their memory by reflecting on logs to fix mistakes or produce new notes and representations. This process is often called <em>dreaming</em>."</span></p>
 
         
             <hr class="divider" />
         
     
-        <a href="https://vitalik.eth.limo/general/2026/10/31/digital_minimalism.html/">
-            <img class="document-image" src="https://readwise-assets.s3.amazonaws.com/media/wisereads/articles/digital-minimalism/cover_image.webp" alt="None" />
+        <a href="https://nytimes.com/2026/11/05/technology/dario-amodei-anthropic-ai.html/">
+            <img class="document-image" src="https://readwise-assets.s3.amazonaws.com/media/wisereads/articles/the-making-of-dario-amodei/cover_image.png" alt="None" />
         </a>
 
         <h3>
-            <a href="https://vitalik.eth.limo/general/2026/10/31/digital_minimalism.html/">Digital minimalism</a>
+            <a href="https://nytimes.com/2026/11/05/technology/dario-amodei-anthropic-ai.html/">The Making of Dario Amodei</a>
         </h3>
         <p class="author">
-            Vitalik Buterin · vitalik.eth.limo
+            Ryan Mac, Kalley Huang, Cade Metz, Georgia Gee · New York Times
         </p>
-        <p>This year, Ethereum co-founder Vitalik Buterin changed how he uses X: <span style="background-color: #fbeeb8;">"I did not leave X the platform, but I did leave X the interface... Get the information benefits of the platform without getting sucked in to the vortex, which does operate on you in powerful subconscious ways that you may not realize."</span></p>
+        <p>Rationalism and effective altruism shaped Anthropic's chief executive, more than two dozen colleagues told New York Times reporters. <span style="background-color: #fbeeb8;">"These schools of thought fused for Dr. Amodei into an unyielding conviction that A.I. could be so dangerous that only he and like-minded technologists could be entrusted with building it."</span></p>
 
         
             <hr class="divider" />
         
     
-        <a href="https://404media.co/manifestos-fear-and-loser-thinking-inside-protons-ai-reckoning/">
-            <img class="document-image" src="https://readwise-assets.s3.amazonaws.com/media/wisereads/articles/manifestos-fear-and-loser-thin/cover_image.png" alt="None" />
+        <a href="https://muratbuffalo.blogspot.com/2026/11/writing-as-thinking-tool.html">
+            <img class="document-image" src="https://readwise-assets.s3.amazonaws.com/media/wisereads/articles/writing-as-a-thinking-tool/cover_image.png" alt="None" />
         </a>
 
         <h3>
-            <a href="https://404media.co/manifestos-fear-and-loser-thinking-inside-protons-ai-reckoning/">Manifestos, Fear, and 'Loser Thinking': Inside Proton's AI Reckoning</a>
+            <a href="https://muratbuffalo.blogspot.com/2026/11/writing-as-thinking-tool.html">Writing as a thinking tool</a>
         </h3>
         <p class="author">
-            Joseph Cox · 404 Media
+            Murat Demirbas · muratbuffalo.blogspot.com
         </p>
-        <p>Inside encrypted email company Proton, 404 Media's Joseph Cox found Slack chats where the CEO berates engineers. <span style="background-color: #fbeeb8;">"The train is coming, get onboard or get crushed. Don't be the professional fax machine operator in the internet age... This will be the last year that we hire engineers, and starting next year we hire what we used to call product managers, to build things with AI."</span></p>
+        <p>MongoDB research scientist Murat Demirbas recalls staring at text on a page in middle school, understanding nothing. Making mind maps on paper made things click for him, and blogging does the same now: <span style="background-color: #fbeeb8;">"I refer back to my own blog constantly. Because I strained my brain writing those posts, rereading them re-fires the same neurons, and I reconstruct the understanding quickly. In this sense, the blog became my external memory. The thoughts I never wrote down do not stick well, because they were never fully thought."</span></p>
 
         
     
@@ -71,15 +71,15 @@ Keep reading to add to your Reader account below 👇
     
         <hr />
         <h2>Most highlighted YouTube Video of the week</h2>
-        <a href="https://youtube.com/watch/?v=4Oq_gdhjYUw">
-            <img class="document-image" src="https://readwise-assets.s3.amazonaws.com/media/wisereads/articles/senior-engineers-are-using-ai-/cover_image.jpg"
+        <a href="https://youtube.com/watch/?v=KfODG5REyss">
+            <img class="document-image" src="https://readwise-assets.s3.amazonaws.com/media/wisereads/articles/this-liquid-can-pass-through-a/cover_image_PKmtRH6.jpg"
                  alt="None" />
         </a>
         <h3>
-            <a href="https://youtube.com/watch/?v=4Oq_gdhjYUw">Senior Engineers Are Using AI Wrong and Software Factories Are Dumb</a>
+            <a href="https://youtube.com/watch/?v=KfODG5REyss">This Liquid Can Pass Through (Almost) Anything</a>
         </h3>
-        <p class="author">Joe Maddalone</p>
-        <p>Many claim that AI coding tools only work for seniors, but developer Joe Maddalone disagrees. <span style="background-color: #fbeeb8;">"When a seasoned developer uses AI, they tend to use it as a hyper-efficient autocomplete for their own mental models... They don't reimagine the work. They just supercharge the baggage and habits they bring to the work."</span></p>
+        <p class="author">Veritasium</p>
+        <p>Veritasium tracks scientists' race to the coldest temperatures possible, turning gas after gas to liquid. Helium held out longest, and when cooled further still, it became a superfluid that does the (seemingly) impossible. <span style="background-color: #fbeeb8;">"If you put it in a cup, a thin film climbs up and over the walls, so it empties itself. You can also use superfluid helium to create a fountain with no moving parts. It is powered solely by light. Scientists spent 30 years looking at this liquid without realizing what they had created."</span></p>
     
 
     <!-- twitter -->
@@ -87,15 +87,15 @@ Keep reading to add to your Reader account below 👇
     
         <hr />
         <h2>Most highlighted Twitter Thread of the week</h2>
-        <a href="https://x.com/jsnnsa/status/2115623382721126826/?rw_tt_thread=True">
-            <img class="document-image" src="https://readwise-assets.s3.amazonaws.com/media/wisereads/articles/how-i-built-the-most-ai-pilled/cover_image.png"
+        <a href="https://x.com/addyosmani/status/2117512471930167377/?rw_tt_thread=True">
+            <img class="document-image" src="https://readwise-assets.s3.amazonaws.com/media/wisereads/articles/critical-thinking-when-agents-/cover_image.png"
                  alt="None" />
         </a>
         <h3>
-            <a href="https://x.com/jsnnsa/status/2115623382721126826/?rw_tt_thread=True">How I Built the Most AI-Pilled Company in the World</a>
+            <a href="https://x.com/addyosmani/status/2117512471930167377/?rw_tt_thread=True">Critical thinking when agents do the work</a>
         </h3>
-        <p class="author">jacob</p>
-        <p>Spawn runs on ten people and $3.1 million a month in tokens. Founder Jacob Sansbury coordinates his agents the way ant colonies do: <span style="background-color: #fbeeb8;">"Ants all start from the same instincts, much like models start from the same training, and that shared starting point means they barely need to talk... The ants talk through the world around them, which stays simple even with 1000s of ants."</span></p>
+        <p class="author">Addy Osmani</p>
+        <p>Cognitive surrender arrives one skipped review at a time, writes Addy Osmani, who is now a member of technical staff at Anthropic. <span style="background-color: #fbeeb8;">"You read the last answer well, so you skim the next one. You just scan the skeleton of the one after that. Then you get asked about a line and can't explain it, even with your agent's help."</span></p>
     
 
     <!-- pdf -->
@@ -104,10 +104,10 @@ Keep reading to add to your Reader account below 👇
         <hr />
         <h2>Most highlighted PDF of the week</h2>
         <h3>
-            <a href="https://readwise-assets.s3.amazonaws.com/media/wisereads/articles/critical-thinking-why-is-it-so/1490.pdf">Critical Thinking: Why Is It So Hard to Teach?</a>
+            <a href="https://readwise-assets.s3.amazonaws.com/media/wisereads/articles/the-school/1498.pdf">The School</a>
         </h3>
-        <p class="author">Daniel T. Willingham</p>
-        <p>Decades of research give a disappointing answer, writes cognitive scientist Daniel Willingham. <span style="background-color: #fbeeb8;">"People who have sought to teach critical thinking have assumed that it is a skill, like riding a bicycle, and that, like other skills, once you learn it, you can apply it in any situation. Research from cognitive science shows that thinking is not that sort of skill."</span></p>
+        <p class="author">Donald Barthelme</p>
+        <p>A teacher narrates a year of small catastrophes in postmodern master Donald Barthelme's 1974 New Yorker story. <span style="background-color: #fbeeb8;">"So we've got thirty kids there, each kid had his or her own little tree to plant, and we've got these thirty dead trees. All these kids looking at these little brown sticks, it was depressing."</span></p>
     
 
     <!-- epub -->
@@ -116,18 +116,17 @@ Keep reading to add to your Reader account below 👇
         <hr />
         <h2>Hand-picked book of the week</h2>
         
-            <a href="https://readwise.io/reader/fd/517789998">
-                <img class="document-image" src="https://readwise-assets.s3.amazonaws.com/media/wisereads/articles/moral-letters-to-lucilius/cover_image.jpg"
+            <a href="https://readwise.io/reader/fd/520203188">
+                <img class="document-image" src="https://readwise-assets.s3.amazonaws.com/media/wisereads/articles/essays/cover_image.jpg"
                      alt="None" />
             </a>
         
         <h3>
-            <a href="https://readwise.io/reader/fd/517789998">Moral Letters to Lucilius</a>
+            <a href="https://readwise.io/reader/fd/520203188">Essays</a>
         </h3>
-        <p class="author">Seneca, translated by Richard M. Gummere</p>
-        <p>Seneca tutored Nero, advised him as emperor, and was eventually ordered by him to take his own life. The 124 letters to his friend Lucilius, written in the last years of his life, put Stoic doctrine to work on crowds, old age, grief, and the shortness of life.</p>
-<p><span style="background-color: #fbeeb8;">"Therefore, Lucilius, do as you write me that you are doing: hold every hour in your grasp. Lay hold of today's task, and you will not need to depend so much upon tomorrow's. While we are postponing, life speeds by. Nothing, Lucilius, is ours, except time. We were entrusted by nature with the ownership of this single thing, so fleeting and slippery that anyone who will can oust us from possession." </span></p>
-<p>This edition of <em>Moral Letters to Lucilius</em> is available through Standard Ebooks. You can explore their ever-expanding collection of high-quality, carefully formatted, and free public domain ebooks <a href="https://standardebooks.org/">here</a>.</p>
+        <p class="author">Ralph Waldo Emerson</p>
+        <p>Emerson left the pulpit in 1832 because he could no longer give communion in good conscience. He lectured for a living after that, and much of the material became two volumes of essays, published in 1841 and 1844. Whitman found his idea of the American poet in them. Nietzsche took the epigraph for The Gay Science from one. Self-Reliance is the best known, and it&rsquo;s where Emerson defends changing his mind.</p>
+<p><span style="background-color: #fbeeb8;">"A foolish consistency is the hobgoblin of little minds, adored by little statesmen and philosophers and divines. With consistency a great soul has simply nothing to do. He may as well concern himself with his shadow on the wall. Speak what you think now in hard words and tomorrow speak what tomorrow thinks in hard words again, though it contradict everything you said today... To be great is to be misunderstood."</span> <br /><br />This edition of <em><a href="https://standardebooks.org/ebooks/ralph-waldo-emerson/essays">Essays</a></em> is available through Standard Ebooks. You can explore their ever-expanding collection of high-quality, carefully formatted, and free public domain ebooks <a href="https://standardebooks.org/ebooks">here</a>.</p>
     
 
     <!-- feed -->
@@ -136,15 +135,15 @@ Keep reading to add to your Reader account below 👇
         <hr />
         <h2>Handpicked RSS feed of the week</h2>
         
-            <a href="https://experimentalhistory.substack.com/feed">
-                <img class="document-image" src="https://readwise-assets.s3.amazonaws.com/media/wisereads/articles/experimental-history/cover_image.webp"
+            <a href="https://teoocriss.substack.com/feed">
+                <img class="document-image" src="https://readwise-assets.s3.amazonaws.com/media/wisereads/articles/perfume-letters/cover_image.webp"
                      alt="None" />
             </a>
         
         <h3>
-            <a href="https://experimentalhistory.substack.com/feed">Experimental History</a>
+            <a href="https://teoocriss.substack.com/feed">perfume &amp; letters</a>
         </h3>
-        <p>Psychologist Adam Mastroianni writes <em>Experimental History</em>, where he picks apart his own field with uncommon humor. From <a href="https://wise.readwise.io/save?url=https://www.experimental-history.com/p/claude-dont-touch-my-lump">Claude, don't touch my lump</a>: <span style="background-color: #fbeeb8;">"Humans survived just fine for several hundred thousand years doing only two jobs, namely, 'hunter' and 'gatherer'. The fact that our modern luxuries feel like bare necessities is proof of our limitless capacity to upgrade our nice-to-haves into must-haves. This is why the labor-lump doesn't shrink, and why the lump of labor fallacy would perhaps be better called the finite desires fallacy."</span></p>
+        <p>Teodoraa writes perfume &amp; letters, threading essays on curiosity and attention with epigraphs from Einstein, Feynman, and Dewey. From <a href="https://wise.readwise.io/save?url=https://teoocriss.substack.com/p/we-lost-the-desire-to-know-things">we lost the desire to know things just out of curiosity</a>: <span style="background-color: #fbeeb8;">"Curiosity requires vulnerability. You have to accept that you don't know everything, that someone else might know more than you and that your understanding can change. There is nothing wrong with being unfamiliar with a subject. What's concerning is losing the willingness to become familiar with it."</span></p>
     
 </main>
  ]]></content:encoded></item>
