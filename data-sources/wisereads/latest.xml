@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/">
 <channel>
-<item><title>Wisereads Vol. 169 — Ralph Waldo Emerson's Essays, Addy Osmani on Critical thinking when agents do the work, and more</title><link>https://wise.readwise.io/issues/wisereads-vol-169/</link><description>
-Last week, we shared a copy of Seneca's Moral Letters to Lucilius, also known as Letters from a Stoic. This week, we're sharing a collection of Ralph Waldo Emerson's essays, including Self-Reliance, Compensation, and The Over-Soul.
+<item><title>Wisereads Vol. 170 — Moral Ambition by Rutger Bregman, Noah Smith on Bumbition, and more</title><link>https://wise.readwise.io/issues/wisereads-vol-170/</link><description>
+Last week, we shared a collection of Ralph Waldo Emerson's essays, including Self-Reliance, Compensation, and The Over-Soul. This week, we're sharing a preview of an on-sale title by Rutger Bregman, Moral Ambition: Stop wasting your talent and start making a difference.
 Keep reading to add to your Reader account below 👇
 
-</description><author>hello@readwise.io (Readwise)</author><pubDate>Sun, 15 Nov 2026 15:04:53 +0000</pubDate><guid>https://wise.readwise.io/issues/wisereads-vol-169/</guid><content:encoded><![CDATA[ 
+</description><author>hello@readwise.io (Readwise)</author><pubDate>Sun, 22 Nov 2026 15:08:50 +0000</pubDate><guid>https://wise.readwise.io/issues/wisereads-vol-170/</guid><content:encoded><![CDATA[ 
 
 
 <main>
-    <h1>Wisereads Vol. 169 — Ralph Waldo Emerson's Essays, Addy Osmani on Critical thinking when agents do the work, and more</h1>
+    <h1>Wisereads Vol. 170 — Moral Ambition by Rutger Bregman, Noah Smith on Bumbition, and more</h1>
     
     <p></p>
-<p>Last week, we shared a copy of Seneca's <em>Moral Letters to Lucilius</em>, also known as <em>Letters from a Stoic</em>. <span style="background-color: #fbeeb8;">This week, we're sharing a collection of Ralph Waldo Emerson's essays, including Self-Reliance, Compensation, and The Over-Soul.</span></p>
+<p>Last week, we shared a collection of Ralph Waldo Emerson's essays, including Self-Reliance, Compensation, and The Over-Soul. <span style="background-color: #fbeeb8;">This week, we're sharing a preview of an on-sale title by Rutger Bregman, <em>Moral Ambition: Stop wasting your talent and start making a difference</em>.</span></p>
 <p>Keep reading to add to your Reader account below 👇</p>
 <p></p>
 <p></p>
@@ -20,49 +20,49 @@ Keep reading to add to your Reader account below 👇
     <hr />
     <h2>Most highlighted Articles of the week</h2>
     
-        <a href="https://anthropic.com/research/components-of-agent-memory/">
-            <img class="document-image" src="https://readwise-assets.s3.amazonaws.com/media/wisereads/articles/the-components-of-agent-memory/cover_image.jpg" alt="None" />
+        <a href="https://stratechery.com/2026/obituaries/">
+            <img class="document-image" src="https://readwise-assets.s3.amazonaws.com/media/wisereads/articles/obituaries/cover_image_p9S7oC4.jpg" alt="None" />
         </a>
 
         <h3>
-            <a href="https://anthropic.com/research/components-of-agent-memory/">The components of agent memory</a>
+            <a href="https://stratechery.com/2026/obituaries/">Obituaries</a>
         </h3>
         <p class="author">
-            Anthropic · anthropic.com
+            Ben Thompson · Stratechery
         </p>
-        <p>Training an agent to capture memories that prove useful down the line is a thorny problem. Anthropic&rsquo;s researchers break down the tradeoffs and how the industry borrows from the human brain. <span style="background-color: #fbeeb8;">"Researchers at Letta and UC Berkeley proposed sleep-time compute as a way for models to use idle time between interactions to reorganize their existing context. The same idea can help agents organize their memory by reflecting on logs to fix mistakes or produce new notes and representations. This process is often called <em>dreaming</em>."</span></p>
+        <p>Jensen Huang's resignation reads as a string of obituaries in tech analyst Ben Thompson's telling. <span style="background-color: #fbeeb8;">"Nvidia's most important moat, however, was the degree to which it was not a normal company. Huang organized Nvidia as an exoskeleton around one man: himself... And, now that he is gone, the exoskeleton is much more poised to collapse than you might expect."</span></p>
 
         
             <hr class="divider" />
         
     
-        <a href="https://nytimes.com/2026/11/05/technology/dario-amodei-anthropic-ai.html/">
-            <img class="document-image" src="https://readwise-assets.s3.amazonaws.com/media/wisereads/articles/the-making-of-dario-amodei/cover_image.png" alt="None" />
+        <a href="https://www.noahpinion.blog/p/bumbition">
+            <img class="document-image" src="https://readwise-assets.s3.amazonaws.com/media/wisereads/articles/bumbition/cover_image.jpg" alt="None" />
         </a>
 
         <h3>
-            <a href="https://nytimes.com/2026/11/05/technology/dario-amodei-anthropic-ai.html/">The Making of Dario Amodei</a>
+            <a href="https://www.noahpinion.blog/p/bumbition">Bumbition</a>
         </h3>
         <p class="author">
-            Ryan Mac, Kalley Huang, Cade Metz, Georgia Gee · New York Times
+            Noah Smith · noahpinion.blog
         </p>
-        <p>Rationalism and effective altruism shaped Anthropic's chief executive, more than two dozen colleagues told New York Times reporters. <span style="background-color: #fbeeb8;">"These schools of thought fused for Dr. Amodei into an unyielding conviction that A.I. could be so dangerous that only he and like-minded technologists could be entrusted with building it."</span></p>
+        <p>Steve Jobs, Jack Dorsey, Charles Darwin, James Cameron, and countless other successful figures had what economist Noah Smith calls "bumbition," a portmanteau of "bum" and "ambition." <span style="background-color: #fbeeb8;">"Time away from the grind of constant striving allows people to broaden their perspective. A lot of unique and original ideas come from recombinant innovation &mdash; from combining insights and perspectives from vastly different fields. Even something as simple as changing the context of your surroundings can improve creativity. For an intelligent person with a restless mind, the 'bum' phase of life leads to a lot of play and exploration that can end up sparking novel ideas."</span></p>
 
         
             <hr class="divider" />
         
     
-        <a href="https://muratbuffalo.blogspot.com/2026/11/writing-as-thinking-tool.html">
-            <img class="document-image" src="https://readwise-assets.s3.amazonaws.com/media/wisereads/articles/writing-as-a-thinking-tool/cover_image.png" alt="None" />
+        <a href="https://claude.com/resources/articles/building-always-on-agents/">
+            <img class="document-image" src="https://readwise-assets.s3.amazonaws.com/media/wisereads/articles/building-always-on-agents/cover_image.gif" alt="None" />
         </a>
 
         <h3>
-            <a href="https://muratbuffalo.blogspot.com/2026/11/writing-as-thinking-tool.html">Writing as a thinking tool</a>
+            <a href="https://claude.com/resources/articles/building-always-on-agents/">Building always-on agents</a>
         </h3>
         <p class="author">
-            Murat Demirbas · muratbuffalo.blogspot.com
+            William Hu · claude.com
         </p>
-        <p>MongoDB research scientist Murat Demirbas recalls staring at text on a page in middle school, understanding nothing. Making mind maps on paper made things click for him, and blogging does the same now: <span style="background-color: #fbeeb8;">"I refer back to my own blog constantly. Because I strained my brain writing those posts, rereading them re-fires the same neurons, and I reconstruct the understanding quickly. In this sense, the blog became my external memory. The thoughts I never wrote down do not stick well, because they were never fully thought."</span></p>
+        <p>Because the latest models have better judgment, and because intelligence is getting cheaper, always-on agents are seeing a bit of a resurgence, explains Anthropic's William Hu in a tour of the architecture. <span style="background-color: #fbeeb8;">"Each stretch of work is called a run: the agent receives an event, completes its task, and then saves information about what happened. A run works inside a session, which is the transcript of messages and tool calls. Once the run is finished, the agent goes back to sleep, and the cycle repeats indefinitely."</span></p>
 
         
     
@@ -71,15 +71,15 @@ Keep reading to add to your Reader account below 👇
     
         <hr />
         <h2>Most highlighted YouTube Video of the week</h2>
-        <a href="https://youtube.com/watch/?v=KfODG5REyss">
-            <img class="document-image" src="https://readwise-assets.s3.amazonaws.com/media/wisereads/articles/this-liquid-can-pass-through-a/cover_image_PKmtRH6.jpg"
+        <a href="https://youtube.com/watch/?v=Enn9dVrRXAo">
+            <img class="document-image" src="https://readwise-assets.s3.amazonaws.com/media/wisereads/articles/stop-doing-agent-archaeology-o/cover_image_tFHNeEd.jpg"
                  alt="None" />
         </a>
         <h3>
-            <a href="https://youtube.com/watch/?v=KfODG5REyss">This Liquid Can Pass Through (Almost) Anything</a>
+            <a href="https://youtube.com/watch/?v=Enn9dVrRXAo">Stop Doing Agent Archaeology on Your Team&#x27;s Code - Richard Feldman, Delta</a>
         </h3>
-        <p class="author">Veritasium</p>
-        <p>Veritasium tracks scientists' race to the coldest temperatures possible, turning gas after gas to liquid. Helium held out longest, and when cooled further still, it became a superfluid that does the (seemingly) impossible. <span style="background-color: #fbeeb8;">"If you put it in a cup, a thin film climbs up and over the walls, so it empties itself. You can also use superfluid helium to create a fountain with no moving parts. It is powered solely by light. Scientists spent 30 years looking at this liquid without realizing what they had created."</span></p>
+        <p class="author">AI Engineer</p>
+        <p>Handing off half-finished agent work leaves the next person guessing, says Delta and Zed builder Richard Feldman. <span style="background-color: #fbeeb8;">"We're just sort of doing this agent archaeology where I go trying to dig back into the history of what happened using these little clues that we have in the little commit snapshots... this is just a big waste of time because the information was there at some point."</span></p>
     
 
     <!-- twitter -->
@@ -87,15 +87,15 @@ Keep reading to add to your Reader account below 👇
     
         <hr />
         <h2>Most highlighted Twitter Thread of the week</h2>
-        <a href="https://x.com/addyosmani/status/2117512471930167377/?rw_tt_thread=True">
-            <img class="document-image" src="https://readwise-assets.s3.amazonaws.com/media/wisereads/articles/critical-thinking-when-agents-/cover_image.png"
+        <a href="https://x.com/poteto/status/2121417335055831368?rw_tt_thread=True">
+            <img class="document-image" src="https://readwise-assets.s3.amazonaws.com/media/wisereads/articles/i-learnt-this-lesson-this-year/cover_image.jpeg"
                  alt="None" />
         </a>
         <h3>
-            <a href="https://x.com/addyosmani/status/2117512471930167377/?rw_tt_thread=True">Critical thinking when agents do the work</a>
+            <a href="https://x.com/poteto/status/2121417335055831368?rw_tt_thread=True">i learnt this lesson this year</a>
         </h3>
-        <p class="author">Addy Osmani</p>
-        <p>Cognitive surrender arrives one skipped review at a time, writes Addy Osmani, who is now a member of technical staff at Anthropic. <span style="background-color: #fbeeb8;">"You read the last answer well, so you skim the next one. You just scan the skeleton of the one after that. Then you get asked about a line and can't explain it, even with your agent's help."</span></p>
+        <p class="author">lauren</p>
+        <p>Lauren Tan, on the team behind Grok Bot, shares a graphic from Lauris where the visual does most of the talking: the boldness-to-brains ratio. Her take: <span style="background-color: #fbeeb8;">"Don't ask if you should do the thing. do it, then come back with a demo or something tangible."</span></p>
     
 
     <!-- pdf -->
@@ -104,10 +104,10 @@ Keep reading to add to your Reader account below 👇
         <hr />
         <h2>Most highlighted PDF of the week</h2>
         <h3>
-            <a href="https://readwise-assets.s3.amazonaws.com/media/wisereads/articles/the-school/1498.pdf">The School</a>
+            <a href="https://readwise-assets.s3.amazonaws.com/media/wisereads/articles/primer-an-ai-framework-for-ins/1506.pdf">Primer: An AI Framework for Instructor-Centered Educational Simulation Creation</a>
         </h3>
-        <p class="author">Donald Barthelme</p>
-        <p>A teacher narrates a year of small catastrophes in postmodern master Donald Barthelme's 1974 New Yorker story. <span style="background-color: #fbeeb8;">"So we've got thirty kids there, each kid had his or her own little tree to plant, and we've got these thirty dead trees. All these kids looking at these little brown sticks, it was depressing."</span></p>
+        <p class="author">Ethan Mollick, Lilach Mollick, Ben Przystanski et al.</p>
+        <p>Wharton's open-source Primer lets teachers turn their expertise into AI-run simulations, write Ethan Mollick and colleagues. Students role-play against an AI character with its own motives, or teach a concept to an AI that doesn't yet grasp it. <span style="background-color: #fbeeb8;">"At their best, [educational simulations] let students practice consequential decisions, inhabit complex roles, receive feedback, and encounter the kind of ambiguity that is difficult to reproduce outside of direct, real-life experience. They are especially valuable when the instructional goal is to apply foundational knowledge under pressure, explain concepts to others, negotiate competing priorities, respond to unexpected questions, or reason within a textured context."</span></p>
     
 
     <!-- epub -->
@@ -116,17 +116,19 @@ Keep reading to add to your Reader account below 👇
         <hr />
         <h2>Hand-picked book of the week</h2>
         
-            <a href="https://readwise.io/reader/fd/520203188">
-                <img class="document-image" src="https://readwise-assets.s3.amazonaws.com/media/wisereads/articles/essays/cover_image.jpg"
+            <a href="https://readwise.io/reader/fd/522816906">
+                <img class="document-image" src="https://readwise-assets.s3.amazonaws.com/media/wisereads/articles/moral-ambition/cover_image.jpg"
                      alt="None" />
             </a>
         
         <h3>
-            <a href="https://readwise.io/reader/fd/520203188">Essays</a>
+            <a href="https://readwise.io/reader/fd/522816906">Moral Ambition</a>
         </h3>
-        <p class="author">Ralph Waldo Emerson</p>
-        <p>Emerson left the pulpit in 1832 because he could no longer give communion in good conscience. He lectured for a living after that, and much of the material became two volumes of essays, published in 1841 and 1844. Whitman found his idea of the American poet in them. Nietzsche took the epigraph for The Gay Science from one. Self-Reliance is the best known, and it&rsquo;s where Emerson defends changing his mind.</p>
-<p><span style="background-color: #fbeeb8;">"A foolish consistency is the hobgoblin of little minds, adored by little statesmen and philosophers and divines. With consistency a great soul has simply nothing to do. He may as well concern himself with his shadow on the wall. Speak what you think now in hard words and tomorrow speak what tomorrow thinks in hard words again, though it contradict everything you said today... To be great is to be misunderstood."</span> <br /><br />This edition of <em><a href="https://standardebooks.org/ebooks/ralph-waldo-emerson/essays">Essays</a></em> is available through Standard Ebooks. You can explore their ever-expanding collection of high-quality, carefully formatted, and free public domain ebooks <a href="https://standardebooks.org/ebooks">here</a>.</p>
+        <p class="author">Rutger Bregman</p>
+        <p>In 2001, neuroscientists scanned the brain of Matthieu Ricard, a Buddhist monk with more than 60,000 hours of meditation, and the press crowned him the happiest man in the world.</p>
+<p>Historian Rutger Bregman opens <em>Moral Ambition</em> with Ricard as a foil: thirty years of full-time work spent inside his own head. This isn't a guide to a happier life but Bregman's case for pointing a working life at problems that actually matter.</p>
+<p><span style="background-color: #fbeeb8;">"You don&rsquo;t do good things because you&rsquo;re a good person. You become a good person by doing good things."</span></p>
+<p>Readers in the US can grab <a href="https://www.readwise.io/books/15499119/rutger-bregman-moral-ambition/">the full ebook for $2.99</a> through the end of November wherever ebooks are sold, including our very own <a href="https://www.readwise.io/books/">Readwise Books</a>.</p>
     
 
     <!-- feed -->
@@ -135,15 +137,15 @@ Keep reading to add to your Reader account below 👇
         <hr />
         <h2>Handpicked RSS feed of the week</h2>
         
-            <a href="https://teoocriss.substack.com/feed">
-                <img class="document-image" src="https://readwise-assets.s3.amazonaws.com/media/wisereads/articles/perfume-letters/cover_image.webp"
+            <a href="https://www.james-lucas.com">
+                <img class="document-image" src="https://readwise-assets.s3.amazonaws.com/media/wisereads/articles/beauty-is-truth/cover_image.webp"
                      alt="None" />
             </a>
         
         <h3>
-            <a href="https://teoocriss.substack.com/feed">perfume &amp; letters</a>
+            <a href="https://www.james-lucas.com">Beauty is Truth</a>
         </h3>
-        <p>Teodoraa writes perfume &amp; letters, threading essays on curiosity and attention with epigraphs from Einstein, Feynman, and Dewey. From <a href="https://wise.readwise.io/save?url=https://teoocriss.substack.com/p/we-lost-the-desire-to-know-things">we lost the desire to know things just out of curiosity</a>: <span style="background-color: #fbeeb8;">"Curiosity requires vulnerability. You have to accept that you don't know everything, that someone else might know more than you and that your understanding can change. There is nothing wrong with being unfamiliar with a subject. What's concerning is losing the willingness to become familiar with it."</span></p>
+        <p>James Lucas writes <em>Beauty is Truth, </em>a Substack known for its deep dives on the stories behind treasured pieces of art. From <a href="https://wise.readwise.io/save?url=https://www.james-lucas.com/p/tolkien-paintings-middle-earth">Tolkien Painted the Real Middle-earth</a>: <span style="background-color: #fbeeb8;">"Before Middle-earth belonged to everyone and grew dear to so many hearts, it belonged to an Oxford professor with a paintbrush, who was working out what lay over the next hill before his characters got there."</span></p>
     
 </main>
  ]]></content:encoded></item>
