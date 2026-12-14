@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/">
 <channel>
-<item><title>Wisereads Vol. 172 — Why Neptune Is The Scariest Planet, Ethan Mollick on the Organizational AI Gap, and more</title><link>https://wise.readwise.io/issues/wisereads-vol-172/</link><description>
-Last week, we shared George Long's translation of Marcus Aurelius' Meditations, a classic of Stoic philosophy. This week, we're sharing Alexandre Dumas' The Count of Monte Cristo, the revenge story of a sailor who's wrongly imprisoned for fourteen years.
+<item><title>Wisereads Vol. 173 — The Principles of Psychology by William James, Dylan on the end of the scrolling era, and more</title><link>https://wise.readwise.io/issues/wisereads-vol-173/</link><description>
+Last week, we shared Alexandre Dumas' The Count of Monte Cristo, the revenge story of a sailor who's wrongly imprisoned for fourteen years. This week, we're sharing William James' The Principles of Psychology, the 1890 tome with seven pages on habit that one reader says can transform your life.
 Keep reading to add to your Reader account below 👇
 
-</description><author>hello@readwise.io (Readwise)</author><pubDate>Sun, 06 Dec 2026 14:47:17 +0000</pubDate><guid>https://wise.readwise.io/issues/wisereads-vol-172/</guid><content:encoded><![CDATA[ 
+</description><author>hello@readwise.io (Readwise)</author><pubDate>Mon, 14 Dec 2026 15:10:41 +0000</pubDate><guid>https://wise.readwise.io/issues/wisereads-vol-173/</guid><content:encoded><![CDATA[ 
 
 
 <main>
-    <h1>Wisereads Vol. 172 — Why Neptune Is The Scariest Planet, Ethan Mollick on the Organizational AI Gap, and more</h1>
+    <h1>Wisereads Vol. 173 — The Principles of Psychology by William James, Dylan on the end of the scrolling era, and more</h1>
     
     <p></p>
-<p>Last week, we shared George Long's translation of Marcus Aurelius' <em>Meditations</em>, a classic of Stoic philosophy. <span style="background-color: #fbeeb8;">This week, we're sharing Alexandre Dumas' <em>The Count of Monte Cristo</em>, the revenge story of a sailor who's wrongly imprisoned for fourteen years.</span></p>
+<p>Last week, we shared Alexandre Dumas' <em>The Count of Monte Cristo</em>, the revenge story of a sailor who's wrongly imprisoned for fourteen years. <span style="background-color: #fbeeb8;">This week, we're sharing William James' <em>The Principles of Psychology</em>, the 1890 tome with seven pages on habit that one reader says can transform your life.</span></p>
 <p>Keep reading to add to your Reader account below 👇</p>
 <p></p>
 <p></p>
@@ -20,49 +20,49 @@ Keep reading to add to your Reader account below 👇
     <hr />
     <h2>Most highlighted Articles of the week</h2>
     
-        <a href="https://www.highagency.com/">
-            <img class="document-image" src="https://readwise-assets.s3.amazonaws.com/media/wisereads/articles/high-agency-in-30-minutes/cover_image.avif" alt="None" />
+        <a href="https://hatchery.build/blog/the-bitter-lesson-for-agent-memory/">
+            <img class="document-image" src="https://readwise-assets.s3.amazonaws.com/media/wisereads/articles/the-bitter-lesson-for-agent-me/cover_image.png" alt="None" />
         </a>
 
         <h3>
-            <a href="https://www.highagency.com/">High Agency in 30 Minutes</a>
+            <a href="https://hatchery.build/blog/the-bitter-lesson-for-agent-memory/">The bitter lesson for agent memory</a>
         </h3>
         <p class="author">
-            George Mack · highagency.com
+            Arjun Kumar · Hatchery
         </p>
-        <p>George Mack's piece on agency is doing the rounds again, describing the type of person who can get a friend out of a foreign jail cell, with a guide to becoming one. <span style="background-color: #fbeeb8;">"Optimism states the glass is half full. Pessimism states the glass is half empty. High agency states you're a tap. You look in the mirror and see a giant tap staring back at you."</span></p>
+        <p>The way agents struggle to effectively reference memories reminds Arjun Kumar of Christopher Nolan's <em>Memento</em>, where Leonard Shelby sets out to find his wife's killer despite his anterograde amnesia. His team locates the design flaw: <span style="background-color: #fbeeb8;">"In designing memory systems for agents, we've carried over some of the implicit constraints of biological systems, which are resource constrained and organised to make the most of available space. Raw sensory events are ephemeral and can't be accessed again. Hence, every event has to be encoded in a compressed form, decoded and consolidated later."</span></p>
 
         
             <hr class="divider" />
         
     
-        <a href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2/">
-            <img class="document-image" src="https://readwise-assets.s3.amazonaws.com/media/wisereads/articles/we-must-pace-the-frontier-part/cover_image.png" alt="None" />
+        <a href="https://felixrieseberg.com/the-slop-machine-is-a-great-editor/">
+            <img class="document-image" src="https://readwise-assets.s3.amazonaws.com/media/wisereads/articles/the-slop-machine-is-a-great-ed/cover_image.png" alt="None" />
         </a>
 
         <h3>
-            <a href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2/">We Must Pace the Frontier, Part 2</a>
+            <a href="https://felixrieseberg.com/the-slop-machine-is-a-great-editor/">The slop machine is a great editor</a>
         </h3>
         <p class="author">
-            Dario Amodei · darioamodei.com
+            Felix Rieseberg · Felix Rieseberg
         </p>
-        <p>Anthropic pushed its next model's pretraining back at least six weeks. CEO Dario Amodei argues voluntary restraint is not enough. <span style="background-color: #fbeeb8;">"Even if Anthropic and most other frontier companies operate completely safely, all it takes is the defection of one company to put the public at risk. The only way to ensure universal compliance is to mandate it in law."</span></p>
+        <p>Felix Rieseberg studied German literature before working on Claude at Anthropic. Models, he argues, edit better than they write. <span style="background-color: #fbeeb8;">"When it comes to text, multiple studies have found that humans reliably rate the familiar, agreeable blob of text higher than something more creative and surprising. So, the first problem: Computers are terrible judges of high-taste text, and humans at scale aren't great at giving high-quality feedback."</span></p>
 
         
             <hr class="divider" />
         
     
-        <a href="https://www.oneusefulthing.org/p/the-organizational-ai-gap">
-            <img class="document-image" src="https://readwise-assets.s3.amazonaws.com/media/wisereads/articles/the-organizational-ai-gap/cover_image.webp" alt="None" />
+        <a href="https://noemamag.com/intellectual-debt-after-generative-ai/">
+            <img class="document-image" src="https://readwise-assets.s3.amazonaws.com/media/wisereads/articles/intellectual-debt-after-genera/cover_image.jpg" alt="None" />
         </a>
 
         <h3>
-            <a href="https://www.oneusefulthing.org/p/the-organizational-ai-gap">The Organizational AI Gap</a>
+            <a href="https://noemamag.com/intellectual-debt-after-generative-ai/">Intellectual Debt After Generative AI</a>
         </h3>
         <p class="author">
-            Ethan Mollick · One Useful Thing
+            James O&#x27;Sullivan · NOEMA
         </p>
-        <p>Three people can now do a department's work, writes Wharton professor Ethan Mollick, and companies are struggling to absorb it. <span style="background-color: #fbeeb8;">"The agents are getting better at working without us faster than they are getting better at working with us, and the AI labs understand single-player work far better than multiplayer."</span></p>
+        <p>Ward Cunningham coined "technical debt" in 1992. Digital humanities lecturer James O'Sullivan extends the idea to generative AI. <span style="background-color: #fbeeb8;">"A large language model can also be queried, and indeed, it can supply reasons without limit, but each of those reasons is simply further output. Generative AI undertakes nothing in making a claim, loses nothing by being wrong and cannot be held tomorrow to what it produced today."</span></p>
 
         
     
@@ -71,15 +71,15 @@ Keep reading to add to your Reader account below 👇
     
         <hr />
         <h2>Most highlighted YouTube Video of the week</h2>
-        <a href="https://youtube.com/watch/?v=or7HNFrK3Lg">
-            <img class="document-image" src="https://readwise-assets.s3.amazonaws.com/media/wisereads/articles/why-neptune-is-the-scariest-pl/cover_image_7CJlRnO.jpg"
+        <a href="https://youtube.com/watch/?v=nHxAIerEGGA">
+            <img class="document-image" src="https://readwise-assets.s3.amazonaws.com/media/wisereads/articles/he-read-75-books-this-year-onl/cover_image_WhL0vsk.jpg"
                  alt="None" />
         </a>
         <h3>
-            <a href="https://youtube.com/watch/?v=or7HNFrK3Lg">Why Neptune Is The Scariest Planet</a>
+            <a href="https://youtube.com/watch/?v=nHxAIerEGGA">He Read 75 Books This Year. Only 10 Mattered.</a>
         </h3>
-        <p class="author">Kurzgesagt – In a Nutshell</p>
-        <p>No spacecraft has visited Neptune since 1989, so science channel Kurzgesagt animated a descent through its clouds. <span style="background-color: #fbeeb8;">"The supersonic winds reach over 2000km/h. If we could teleport one of these storms to Earth, it would just delete human civilization, rip away the ground down to the bedrock, and grind it flat."</span></p>
+        <p class="author">Tiago Forte</p>
+        <p>Tiago Forte and BookTuber Alex Wykowski compare how they review a year of reading. Forte highlights sparingly. <span style="background-color: #fbeeb8;">"I often find they are highlighting what they already know or what they already believe or what they already agree with. To me, that is the worst criterion because if you think about it, there's this idea I came across in a book one time that the essence of learning is surprise."</span></p>
     
 
     <!-- twitter -->
@@ -87,15 +87,15 @@ Keep reading to add to your Reader account below 👇
     
         <hr />
         <h2>Most highlighted Twitter Thread of the week</h2>
-        <a href="https://x.com/awilkinson/status/2127434438682542350/?rw_tt_thread=True">
-            <img class="document-image" src="https://readwise-assets.s3.amazonaws.com/media/wisereads/articles/software-ate-the-world-now-it-/cover_image.jpg"
+        <a href="https://x.com/satyanadella/status/2129601701812592963/?rw_tt_thread=True">
+            <img class="document-image" src="https://readwise-assets.s3.amazonaws.com/media/wisereads/articles/the-two-frontiers-of-intellige/cover_image.jpg"
                  alt="None" />
         </a>
         <h3>
-            <a href="https://x.com/awilkinson/status/2127434438682542350/?rw_tt_thread=True">Software Ate the World. Now It&#x27;s Starving to Death.</a>
+            <a href="https://x.com/satyanadella/status/2129601701812592963/?rw_tt_thread=True">The Two Frontiers of Intelligence</a>
         </h3>
-        <p class="author">Andrew Wilkinson</p>
-        <p>Twenty years of buying software companies led Andrew Wilkinson to an unlikely parallel for AI: aluminum. <span style="background-color: #fbeeb8;">"The only way to make money in aluminum is owning cheap electricity and massive industrial scale. AI is doing the exact same thing to code. Soon, spinning up custom software will feel like tearing off a sheet of aluminum foil."</span></p>
+        <p class="author">Satya Nadella</p>
+        <p>George Stigler priced information search in 1961. Microsoft CEO Satya Nadella does the same for AI. <span style="background-color: #fbeeb8;">"I think we need a similar framework for the economics of intelligence. The objective is not to maximize the intelligence brought to bear on every task, but to match the right level of intelligence and effort to each task, so that we create the most economic value relative to cost."</span></p>
     
 
     <!-- pdf -->
@@ -104,10 +104,10 @@ Keep reading to add to your Reader account below 👇
         <hr />
         <h2>Most highlighted PDF of the week</h2>
         <h3>
-            <a href="https://readwise-assets.s3.amazonaws.com/media/wisereads/articles/berkshire-hathaway-announces-t/1522.pdf">Berkshire Hathaway Announces the Passing of Warren E. Buffett, Its Chairman Emeritus</a>
+            <a href="https://readwise-assets.s3.amazonaws.com/media/wisereads/articles/intelligence-as-a-resource-how/1538.pdf">Intelligence as a Resource: How Exactly Should We Think About Artificial Intelligence?</a>
         </h3>
-        <p class="author">Berkshire Hathaway Inc.</p>
-        <p>Upon Warren Buffett's passing, Berkshire CEO Greg Abel shares a tribute and recalls Buffett's last Thanksgiving message. <span style="background-color: #fbeeb8;">"Kindness, he wrote, 'compounds, and at a better rate than anything Charlie and I ever bought.' He was writing about his own teachers, and about everything they had given him without ever sending a bill."</span></p>
+        <p class="author">Sébastien Krier</p>
+        <p>Eric Drexler's 2019 report <em>Reframing Superintelligence</em> got little attention. Google DeepMind's S&eacute;bastien Krier thinks it should have. <span style="background-color: #fbeeb8;">"If AGI outsmarts us, we are said to be like chimps who were overpowered by humans, or the Aztecs conquered by the more capable Cort&eacute;s. If a single lab gets to shape the entire lightcone, then it is imperative to win the race at all costs."</span></p>
     
 
     <!-- epub -->
@@ -116,19 +116,19 @@ Keep reading to add to your Reader account below 👇
         <hr />
         <h2>Hand-picked book of the week</h2>
         
-            <a href="https://readwise.io/reader/fd/528328173">
-                <img class="document-image" src="https://readwise-assets.s3.amazonaws.com/media/wisereads/articles/the-count-of-monte-cristo/cover_image.jpg"
+            <a href="https://readwise.io/reader/fd/531533357">
+                <img class="document-image" src="https://readwise-assets.s3.amazonaws.com/media/wisereads/articles/the-principles-of-psychology-v/cover_image_vIi3k6l.jpg"
                      alt="None" />
             </a>
         
         <h3>
-            <a href="https://readwise.io/reader/fd/528328173">The Count of Monte Cristo</a>
+            <a href="https://readwise.io/reader/fd/531533357">The Principles of Psychology, Volume 1</a>
         </h3>
-        <p class="author">Alexandre Dumas</p>
-        <p><em>The Count of Monte Cristo</em> ran as a newspaper serial in Paris from 1844 to 1846, telling the story of nineteen-year-old Edmond Dant&egrave;s, who's framed and wrongly imprisoned for fourteen years at the Ch&acirc;teau d'If, a real prison on an island off Marseille. Upon his escape, riches enable him to seek revenge on the men who betrayed him. Honor, love, revenge, and forgiveness are the themes that make this behemoth of a novel a timeless read.</p>
-<p>Near the end of the book, Dant&egrave;s writes to a young man who wanted to die:</p>
-<p><span style="background-color: #fbeeb8;">"There is neither happiness nor misery in the world; there is only the comparison of one state with another, nothing more. He who has felt the deepest grief is best able to experience supreme happiness. We must have felt what it is to die, Morrel, that we may appreciate the enjoyments of living." </span></p>
-<p>This edition of <a href="https://standardebooks.org/ebooks/alexandre-dumas/the-count-of-monte-cristo/chapman-and-hall"><em>The Count of Monte Cristo</em></a>, in the Chapman and Hall translation, is available through Standard Ebooks. You can explore their ever-expanding collection of high-quality, carefully formatted, and free public domain ebooks <a href="https://standardebooks.org/ebooks">here</a>.</p>
+        <p class="author">William James</p>
+        <p>Readers are unearthing wisdom from William James's 1890 tome on stream of consciousness, emotion, habit, and will. James, often called the father of American psychology, taught at Harvard after earning his medical degree. <em>The Principles of Psychology</em> was the product of his classes: two volumes and nearly 1,400 pages.</p>
+<p>Volume 1 is the focus of <a href="https://wise.readwise.io/save?url=https://x.com/BlondB00/status/2128108121981940027">this viral post</a> where Blond begged: "for the sake of all that is holy, if you truly, truly want to transform your life, read these seven pages." The pages in question open on habits:</p>
+<p><span style="background-color: #fbeeb8;">"Habit is thus the enormous fly-wheel of society, its most precious conservative agent. It alone is what keeps us all within the bounds of ordinance, and saves the children of fortune from the envious uprisings of the poor. It alone prevents the hardest and most repulsive walks of life from being deserted by those brought up to tread therein. It keeps the fisherman and the deck-hand at sea through the winter; it holds the miner in his darkness, and nails the countryman to his log-cabin and his lonely farm through all the months of snow; it protects us from invasion by the natives of the desert and the frozen zone."</span></p>
+<p>This edition of <a href="https://www.gutenberg.org/ebooks/57628">The Principles of Psychology, Volume 1</a> is available through Project Gutenberg. You can explore their collection of more than 75,000 free public domain ebooks <a href="https://www.gutenberg.org">here</a>.</p>
     
 
     <!-- feed -->
@@ -137,15 +137,15 @@ Keep reading to add to your Reader account below 👇
         <hr />
         <h2>Handpicked RSS feed of the week</h2>
         
-            <a href="https://alexanderomance.substack.com/feed">
-                <img class="document-image" src="https://readwise-assets.s3.amazonaws.com/media/wisereads/articles/alexander-romance/cover_image.webp"
+            <a href="https://uncynical.substack.com/feed">
+                <img class="document-image" src="https://readwise-assets.s3.amazonaws.com/media/wisereads/articles/uncynical/cover_image_XzuWwgP.jpg"
                      alt="None" />
             </a>
         
         <h3>
-            <a href="https://alexanderomance.substack.com/feed">Alexander Romance</a>
+            <a href="https://uncynical.substack.com/feed">Uncynical</a>
         </h3>
-        <p>Alexander shares essays on becoming exceptional three times a week, pairing philosophy and self-improvement with Renaissance paintings and Paul Graham quotes. From <a href="https://wise.readwise.io/save?url=https://alexanderomance.substack.com/p/how-to-articulate-your-thoughts-better">How to Articulate Your Thoughts Better Than 99% of People</a>: <span style="background-color: #fbeeb8;">"Deep thinking is about forcing yourself to be articulate. Most advancements in thought can only be made through a long, continuous struggle to work a jagged idea, philosophy, or hypothesis down to a smooth, articulate gem."</span></p>
+        <p>Dylan writes about technology, storytelling, parenthood, and more on <em>Uncynical.&nbsp;</em>His&nbsp;essay on the end of scrolling drew nearly 200,000 reads. From <a href="https://wise.readwise.io/save?url=https://uncynical.substack.com/p/the-end-of-our-smartphone-era">I think we're nearing the end of the scrolling era</a>: <span style="background-color: #fbeeb8;">"I heard Ed Sheeran and Aziz Ansari don't have phones. They of course employ teams that use phones and handle logistics for them so they can live that way. But I think it could be the new flex and more and more people will find a way to make it work. Status symbols aren't ideal, but results are results. Bottom line is: We can all live better than this and I think we will soon."</span></p>
     
 </main>
  ]]></content:encoded></item>
